@@ -174,3 +174,5 @@ def go():
         choice = menu() 
  
     print("Good bye.")
+
+go()
